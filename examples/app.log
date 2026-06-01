@@ -1,0 +1,7 @@
+2026-05-31 10:00:01 INFO  Server started on port 8080
+2026-05-31 10:00:02 DEBUG Connection pool initialized with 10 connections
+2026-05-31 10:00:05 INFO  GET /api/users 200 42ms
+2026-05-31 10:00:07 WARN  Rate limit approaching for IP 192.168.1.100
+2026-05-31 10:00:08 INFO  GET /api/products 200 15ms
+2026-05-31 10:00:10 ERROR Failed to connect to database: timeout
+2026-05-31 10:00:11 FATAL Application shutting down
